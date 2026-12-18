@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nova AI | Personal Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <aside class="sidebar">
+
+            <h2 class="logo">✦ NOVA AI</h2>
+
+            <button class="new-chat" id="newChatBtn">
+                + New Chat
+            </button>
+
+            <div class="sidebar-footer">
+                <p>Powered by Gemini AI</p>
+                <p>Personal AI Assistant</p>
+            </div>
+
+        </aside>
+
+        <main class="chat-area">
+
+            <header class="top-bar">
+                <h3>Nova Assistant</h3>
+                <span class="status" id="status">● Online</span>
+            </header>
+
+            <section class="chat-messages" id="chatMessages">
+
+                <div class="welcome">
+                    <h1>Hey, welcome to Nova AI.</h1>
+                    <p>Your personal AI assistant. Ask me anything.</p>
+                </div>
+
+            </section>
+
+            <template id="welcomeTemplate">
+                <div class="welcome">
+                    <h1>Hey, welcome to Nova AI.</h1>
+                    <p>Your personal AI assistant. Ask me anything.</p>
+                </div>
+            </template>
+<div class="input-area">
+
+    <input
+        type="text"
+        id="userInput"
+        class="composer-input"
+        placeholder="Ask Nova anything..."
+        autocomplete="off"
+        aria-label="Message Nova AI"
+    >
+
+    <button id="sendBtn" class="composer-send" type="button">
+        Send
+    </button>
+
+</div>
+
+            <p class="disclaimer">
+                Nova AI can make mistakes. Verify important information.
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
